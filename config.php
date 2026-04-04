@@ -3,10 +3,10 @@
 session_start();
 
 // Database credentials
-define('DB_HOST', 'localhost');
-define('DB_USER', 'root');
-define('DB_PASS', 'rootroot');
-define('DB_NAME', 'ecommerce_db');
+define('DB_HOST', 'sql105.infinityfree.com');
+define('DB_USER', 'if0_41580843');
+define('DB_PASS', '(Your vPanel Password)');
+define('DB_NAME', 'if0_41580843_Elixa_Shine_db');
 
 // Create connection with UTF8MB4 support
 $conn = mysqli_connect(DB_HOST, DB_USER, DB_PASS, DB_NAME);
